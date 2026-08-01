@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarvesh Daphale | Electronics & Robotics Engineer</title>
+  <meta name="description"
+    content="Portfolio of Sarvesh Daphale, Electronics & Robotics Engineer specializing in embedded systems, control automation, and mechanical CAD design (SolidWorks & Fusion 360). Mechanical Lead for ABU Robocon Team Vulcans.">
+
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300..900;1,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons CDN (Ultra-light variant) -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Smooth Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+  <!-- Dynamic Glassmorphic Navigation -->
+  <nav class="navbar" id="main-nav">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <span class="logo-accent">S</span>D<span>.</span>
+      </a>
+
+      <button class="nav-toggle" id="menu-btn" aria-label="Toggle Menu">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu-list">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#profile" class="nav-link">Profile</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#cad-gallery" class="nav-link">CAD Gallery</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+        <!-- Glassmorphic Theme Toggle Switch -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-sun theme-toggle-icon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION (Cinematic interactive engineering blueprint canvas) -->
+    <section id="home" class="hero-section">
+      <div class="hero-blueprint-grid"></div>
+      <div class="hero-bg-overlay"></div>
+
+      <!-- Vector ENTC Schematic & Signals backdrop -->
+      <div class="hero-blueprint-crosshair animate-fade-in-up">
+        <svg viewBox="0 0 200 200" class="crosshair-svg-entc">
+          <!-- Signal Rings -->
+          <circle cx="100" cy="100" r="85" class="schematic-circle" />
+          <circle cx="100" cy="100" r="50" class="schematic-circle-dash" />
+
+          <!-- Circuit Traces & Tracks -->
+          <path d="M 15 100 L 50 100 L 70 80 L 100 80 L 110 90 L 150 90 L 160 100 L 185 100"
+            class="schematic-trace trace-1" />
+          <path d="M 30 140 L 70 140 L 90 120 L 130 120 L 150 140 L 170 140" class="schematic-trace trace-2" />
+          <path d="M 100 15 L 100 50 L 80 70 L 80 100 L 90 110 L 90 150 L 100 160 L 100 185"
+            class="schematic-trace trace-3" />
+
+          <!-- Microcontroller Symbol / Chip footprint -->
+          <rect x="85" y="85" width="30" height="30" rx="3" class="schematic-chip" />
+          <!-- Pin lines -->
+          <line x1="80" y1="90" x2="85" y2="90" class="schematic-pin" />
+          <line x1="80" y1="95" x2="85" y2="95" class="schematic-pin" />
+          <line x1="80" y1="100" x2="85" y2="100" class="schematic-pin" />
+          <line x1="80" y1="105" x2="85" y2="105" class="schematic-pin" />
+          <line x1="80" y1="110" x2="85" y2="110" class="schematic-pin" />
+
+          <line x1="115" y1="90" x2="120" y2="90" class="schematic-pin" />
+          <line x1="115" y1="95" x2="120" y2="95" class="schematic-pin" />
+          <line x1="115" y1="100" x2="120" y2="100" class="schematic-pin" />
+          <line x1="115" y1="105" x2="120" y2="105" class="schematic-pin" />
+          <line x1="115" y1="110" x2="120" y2="110" class="schematic-pin" />
+
+          <line x1="90" y1="80" x2="90" y2="85" class="schematic-pin" />
+          <line x1="95" y1="80" x2="95" y2="85" class="schematic-pin" />
+          <line x1="100" y1="80" x2="100" y2="85" class="schematic-pin" />
+          <line x1="105" y1="80" x2="105" y2="85" class="schematic-pin" />
+          <line x1="110" y1="80" x2="110" y2="85" class="schematic-pin" />
+
+          <line x1="90" y1="115" x2="90" y2="120" class="schematic-pin" />
+          <line x1="95" y1="115" x2="95" y2="120" class="schematic-pin" />
+          <line x1="100" y1="115" x2="100" y2="120" class="schematic-pin" />
+          <line x1="105" y1="115" x2="105" y2="120" class="schematic-pin" />
+          <line x1="110" y1="115" x2="110" y2="120" class="schematic-pin" />
+
+          <!-- Signal Waveforms -->
+          <!-- Sine Wave (Signal Processing Symbol) -->
+          <path d="M 55 50 Q 60 40, 65 50 T 75 50 T 85 50" class="schematic-wave" />
+          <!-- Square Wave (Digital pulse Symbol) -->
+          <path d="M 125 150 L 130 150 L 130 140 L 138 140 L 138 150 L 146 150 L 146 140 L 154 140 L 154 150"
+            class="schematic-wave" />
+
+          <!-- Logic Gate Symbols (e.g. NAND Gate) -->
+          <!-- Inputs -->
+          <line x1="25" y1="30" x2="35" y2="30" class="schematic-pin" />
+          <line x1="25" y1="36" x2="35" y2="36" class="schematic-pin" />
+          <!-- Gate outline -->
+          <path d="M 35 27 L 42 27 A 6 6 0 0 1 48 33 A 6 6 0 0 1 42 39 L 35 39 Z" class="schematic-gate" />
+          <!-- NAND bubble -->
+          <circle cx="50" cy="33" r="1.5" class="schematic-gate" />
+          <!-- Output -->
+          <line x1="51.5" y1="33" x2="60" y2="33" class="schematic-pin" />
+        </svg>
+        <span class="crosshair-coord">SYS: ENTC_ROBOTICS // SIG_BAND: 2.4GHz // CONTROLLER: STM32F4_DSP</span>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-header-container">
+          <div class="hero-eyebrow animate-fade-in-up">ELECTRONICS & ROBOTICS ENGINEER</div>
+          <h1 class="hero-title animate-fade-in-up delay-1">SARVESH DAPHALE</h1>
+          <p class="hero-tagline animate-fade-in-up delay-2">Robotics & Embedded Systems | Passionate Mechanical CAD
+            Designer</p>
+          <p class="hero-subline animate-fade-in-up delay-3">PES's Modern College of Engineering · Pune</p>
+        </div>
+
+        <div class="hero-cta-wrapper animate-fade-in-up delay-4">
+          <a href="#projects" class="btn-primary-gradient">
+            <span>View Projects</span>
+            <div class="btn-icon-circle">
+              <i class="ph ph-arrow-down"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE / ABOUT SECTION (Asymmetric split with co-curricular log panel, light background) -->
+    <section id="profile" class="profile-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="profile-grid">
+
+          <!-- Co-curriculars and stats column -->
+          <div class="profile-visual-col">
+            <!-- Co-curricular Activities Panel (Double-Bezel) -->
+            <div class="profile-cocurricular-card-outer">
+              <div class="profile-cocurricular-card-inner">
+                <span class="cocurricular-card-eyebrow">CO-CURRICULAR LOGS</span>
+                
+                <div class="cocurricular-item">
+                  <div class="cocurricular-header">
+                    <div class="cocurricular-icon">
+                      <i class="ph ph-game-controller"></i>
+                    </div>
+                    <div>
+                      <h4 class="cocurricular-title">Esports Gamer</h4>
+                      <span class="cocurricular-subtitle">Tactical FPS & Strategy</span>
+                    </div>
+                  </div>
+                  <p class="cocurricular-desc">Competing in high-pressure tactical environments, sharpening fast reaction loops, predictive spatial awareness, and real-time team coordination.</p>
+                </div>
+
+                <div class="cocurricular-divider"></div>
+
+                <div class="cocurricular-item">
+                  <div class="cocurricular-header">
+                    <div class="cocurricular-icon">
+                      <i class="ph ph-music-notes-simple"></i>
+                    </div>
+                    <div>
+                      <h4 class="cocurricular-title">Music Artist</h4>
+                      <span class="cocurricular-subtitle">Classical Flute & Guitar</span>
+                    </div>
+                  </div>
+                  <p class="cocurricular-desc">Expressing creativity through acoustic guitar and Indian classical flute, blending mathematical rhythm with fluid, organic acoustic expression.</p>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="profile-stats-grid">
+              <div class="stat-card">
+                <div class="stat-num">02</div>
+                <div class="stat-label">Robocon Seasons</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">TOP 15</div>
+                <div class="stat-label">National Ranking</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">20+</div>
+                <div class="stat-label">Engineers Led</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bio text column -->
+          <div class="profile-body-col">
+            <span class="section-label">01 // PROFILE</span>
+            <h2 class="section-heading">ENGINEERING ACROSS SYSTEMS.</h2>
+            <p class="profile-highlight">
+              Electronics & Telecommunication graduate by degree, mechanical CAD designer and robotics developer by
+              passion.
+            </p>
+            <div class="bio-text">
+              <p>
+                I am an Electronics & Telecommunication Engineer from PES's Modern College of Engineering, Pune. While
+                my formal education is built on embedded systems, control theory, and hardware-software integration, my
+                deep passion for physical machines drove me to master mechanical design and CAD modeling as a core
+                pursuit.
+              </p>
+              <p>
+                For two consecutive seasons of the prestigious <strong>ABU Robocon (2025 & 2026)</strong>, I bridged
+                these domains by serving as the <strong>Mechanical Lead</strong> for Team Vulcans. I managed mechanical
+                design, machining, and full structural integration for a 20-member team, applying SolidWorks, Fusion
+                360, GD&T, and DFM/DFA to build competition-ready autonomous machinery.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ON THE BENCH (Robotics Projects Showcase, Horizontal scroll track with actual CAD photos) -->
+    <section id="projects" class="projects-section section-padding dark-tint scroll-reveal">
+      <div class="container">
+        <div class="section-header-centered">
+          <span class="section-label">02 // PROJECTS</span>
+          <h2 class="section-heading text-light">ON THE BENCH</h2>
+          <p class="section-desc">Active mechanisms and robotic platforms engineered for the national arena.</p>
+        </div>
+
+        <div class="projects-carousel-container">
+          <div class="projects-carousel" id="projects-track">
+
+            <!-- Project Card 1: ABU Robocon 2026 -->
+            <div class="project-card-outer">
+              <div class="project-card-inner">
+                <div class="project-img-wrapper">
+                  <img src="assets/robocon_cad_2.jpg" alt="ABU Robocon 2026 Competition Robot Assembly CAD model"
+                    class="project-img">
+                  <div class="project-label-overlay">
+                    <span class="project-tag">ROBOCON 2026</span>
+                    <span class="project-year">PUNE, 2026</span>
+                  </div>
+                </div>
+                <div class="project-details">
+                  <h3 class="project-title">ABU Robocon 2026</h3>
+                  <div class="project-role">Mechanical Lead / Team Vulcans</div>
+                  <p class="project-summary">
+                    Owned the full mechanical design, fabrication, and system integration. Designed advanced linkages
+                    and structural subsystems, guiding a 20-member team to a Top 15 National Finish.
+                  </p>
+                  <div class="project-footer-spec">
+                    <span class="spec-item">SolidWorks</span>
+                    <span class="spec-item">GD&T</span>
+                    <span class="spec-item">DFM / DFA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Card 2: ABU Robocon 2025 -->
+            <div class="project-card-outer">
+              <div class="project-card-inner">
+                <div class="project-img-wrapper">
+                  <img src="assets/robocon_cad_5.jpg" alt="ABU Robocon 2025 Robot placement mechanism CAD model"
+                    class="project-img">
+                  <div class="project-label-overlay">
+                    <span class="project-tag">ROBOCON 2025</span>
+                    <span class="project-year">PUNE, 2025</span>
+                  </div>
+                </div>
+                <div class="project-details">
+                  <h3 class="project-title">ABU Robocon 2025</h3>
+                  <div class="project-role">Core Team Member / Team Vulcans</div>
+                  <p class="project-summary">
+                    Contributed to robot design, structural stress simulations, and CNC fabrication under tight
+                    timelines. Collaborated across mechanical and electronics interfaces to build an agile competition
+                    robot.
+                  </p>
+                  <div class="project-footer-spec">
+                    <span class="spec-item">Fusion 360</span>
+                    <span class="spec-item">FEA Simulation</span>
+                    <span class="spec-item">CNC Milling</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Card 3: Obstacle Detection System -->
+            <div class="project-card-outer">
+              <div class="project-card-inner">
+                <div class="blueprint-canvas">
+                  <div class="blueprint-grid-overlay"></div>
+                  <!-- SVG Schematic System Layout representation -->
+                  <svg class="blueprint-svg" viewBox="0 0 100 60">
+                    <!-- Sensor emitter and rays -->
+                    <rect x="15" y="20" width="22" height="20" rx="3" class="blueprint-line" style="fill: none;" />
+                    <text x="18" y="32" class="blueprint-text">ESP32</text>
+                    <!-- Sensor eye 1 -->
+                    <circle cx="50" cy="20" r="5" class="blueprint-line" />
+                    <circle cx="50" cy="20" r="1.5" class="blueprint-line" />
+                    <!-- Sensor eye 2 -->
+                    <circle cx="50" cy="40" r="5" class="blueprint-line" />
+                    <circle cx="50" cy="40" r="1.5" class="blueprint-line" />
+                    <!-- Wires -->
+                    <line x1="37" y1="25" x2="45" y2="20" class="blueprint-line wire" />
+                    <line x1="37" y1="35" x2="45" y2="40" class="blueprint-line wire" />
+                    <!-- Detection cone -->
+                    <path d="M 55 20 L 90 2 L 90 58 L 55 40 Z" class="blueprint-cone" />
+                    <line x1="75" y1="12" x2="75" y2="48" class="blueprint-line" style="stroke-dasharray: 1,3;" />
+                    <text x="65" y="32" class="blueprint-text">SCANNING</text>
+                  </svg>
+                  <div class="project-label-overlay">
+                    <span class="project-tag">EMBEDDED SYSTEMS</span>
+                    <span class="project-year">PUNE, 2025</span>
+                  </div>
+                </div>
+                <div class="project-details">
+                  <h3 class="project-title">Obstacle Detection System</h3>
+                  <div class="project-role">Independent Developer</div>
+                  <p class="project-summary">
+                    Designed and integrated an ESP32-based obstacle detection and avoidance system. Utilized sensor
+                    fusion of ultrasonic and IR sensors with real-time response logic for low-latency obstacle
+                    avoidance.
+                  </p>
+                  <div class="project-footer-spec">
+                    <span class="spec-item">ESP32 / Arduino</span>
+                    <span class="spec-item">Sensor Fusion</span>
+                    <span class="spec-item">RTOS Logic</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAD GALLERY (Asymmetric Bento Grid of Actual CAD screenshots) -->
+    <section id="cad-gallery" class="cad-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="profile-title-col">
+          <span class="section-label">03 // ENGINEERING DRAWS</span>
+          <h2 class="section-heading">CAD GALLERY</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Bento Item 1: Large Featured Subsystem (KFS Collection) -->
+          <div class="bento-card bento-large">
+            <div class="bento-card-inner">
+              <div class="bento-img-container">
+                <img src="assets/robocon_cad_3.jpg" alt="ABU Robocon Robot collection intake chassis model"
+                  class="bento-img">
+                <div class="bento-overlay">
+                  <div class="bento-meta">
+                    <span class="bento-tag">SOLIDWORKS ASSEMBLY</span>
+                    <h3 class="bento-title">KFS Collection Subsystem</h3>
+                    <p class="bento-desc">High-speed active roller collection intake system. Features optimal gear
+                      reduction, optimized linkages, and lightweight carbon fiber structural spacers.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Item 2: Weapon Subsystem (Medium top right) -->
+          <div class="bento-card bento-medium">
+            <div class="bento-card-inner">
+              <div class="bento-img-container">
+                <img src="assets/robocon_cad_4.jpg" alt="Pneumatic ring weapon assembly launcher subsystem model"
+                  class="bento-img">
+                <div class="bento-overlay">
+                  <div class="bento-meta">
+                    <span class="bento-tag">ASSEMBLY DETAIL</span>
+                    <h3 class="bento-title">Weapon-Assembly Subsystem</h3>
+                    <p class="bento-desc">High-power pneumatic shooter subsystem with precision-aligned guides and
+                      safety lock linkages designed for match repeatability.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Item 3: Lift Mechanism Detail (Medium bottom right) -->
+          <div class="bento-card bento-small">
+            <div class="bento-card-inner">
+              <div class="bento-img-container">
+                <img src="assets/robocon_cad_1.jpg" alt="Lift mechanism active elevator detail CAD model"
+                  class="bento-img">
+                <div class="bento-overlay">
+                  <div class="bento-meta">
+                    <span class="bento-tag">MECHANISM DETAIL</span>
+                    <h3 class="bento-title">Lift & Placement Mechanism</h3>
+                    <p class="bento-desc">Precision elevator columns and platform slides with integrated pneumatic
+                      cylinder actuation for placing match objects at exact elevations.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Item 4: Asymmetric Text Quote Card to Break Rhythm (Full Width) -->
+          <div class="bento-card bento-text-card">
+            <div class="bento-text-inner">
+              <span class="bento-text-eyebrow">PHILOSOPHY</span>
+              <p class="bento-quote">
+                "CAD is not just documentation; it is the arena where physical issues are solved before the first metal
+                sheet is cut."
+              </p>
+              <div class="bento-quote-author">— Sarvesh Daphale</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE SKILLS (4-Column clean grid, typography-focused with vertical lines) -->
+    <section id="skills" class="skills-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="skills-header">
+          <span class="section-label">04 // CORE CAPABILITIES</span>
+          <h2 class="section-heading">TECHNICAL STACK</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- Column 1 -->
+          <div class="skills-column">
+            <h3 class="skill-category-title">CAD & Design</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">SolidWorks</span>
+                <span class="skill-level">Advanced</span>
+              </li>
+              <li>
+                <span class="skill-name">Fusion 360</span>
+                <span class="skill-level">Proficient</span>
+              </li>
+              <li>
+                <span class="skill-name">3D Assembly & Modeling</span>
+                <span class="skill-level">Full Cycle</span>
+              </li>
+              <li>
+                <span class="skill-name">GD&T Fundamentals</span>
+                <span class="skill-level">Precision Fits</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="skills-column">
+            <h3 class="skill-category-title">Manufacturing</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">DFM / DFA Analysis</span>
+                <span class="skill-level">Production Ready</span>
+              </li>
+              <li>
+                <span class="skill-name">Tolerance Stack-up</span>
+                <span class="skill-level">Worst-Case & RSS</span>
+              </li>
+              <li>
+                <span class="skill-name">Sheet Metal & CNC Milling</span>
+                <span class="skill-level">Fabrication Design</span>
+              </li>
+              <li>
+                <span class="skill-name">3D Printing & Prototyping</span>
+                <span class="skill-level">FDM / SLA</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="skills-column">
+            <h3 class="skill-category-title">Mechanism Design</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Linkages & Kinematics</span>
+                <span class="skill-level">4-Bar / Slider Crank</span>
+              </li>
+              <li>
+                <span class="skill-name">Gear Trains & Drivetrains</span>
+                <span class="skill-level">Spur / Planetary / Holonomic</span>
+              </li>
+              <li>
+                <span class="skill-name">Actuation Systems</span>
+                <span class="skill-level">Pneumatics & DC Servo</span>
+              </li>
+              <li>
+                <span class="skill-name">Rigid Body Simulations</span>
+                <span class="skill-level">Motion Studies</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4 -->
+          <div class="skills-column">
+            <h3 class="skill-category-title">Process & Integration</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Embedded Platforms</span>
+                <span class="skill-level">Arduino / ESP32</span>
+              </li>
+              <li>
+                <span class="skill-name">Control & PID Loops</span>
+                <span class="skill-level">Closed-Loop Actuation</span>
+              </li>
+              <li>
+                <span class="skill-name">Design Reviews & QA</span>
+                <span class="skill-level">Lead Presenter</span>
+              </li>
+              <li>
+                <span class="skill-name">Technical Documentation</span>
+                <span class="skill-level">BOMs & Assembly Manuals</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & LEADERSHIP SECTION (Featuring 4-card credentials grid, dark theme) -->
+    <section id="certifications" class="certifications-section section-padding dark-tint scroll-reveal">
+      <div class="container">
+
+        <div class="section-header-centered">
+          <span class="section-label">04 // CREDENTIALS</span>
+          <h2 class="section-heading text-light">CERTIFICATIONS & APPRECIATION</h2>
+          <p class="section-desc">Formal validations in computer-aided design, AI technologies, workshop leadership, and
+            national robotics championships.</p>
+        </div>
+
+        <!-- Infinite Rolling Certifications Carousel -->
+        <div class="certs-carousel-container">
+          <div class="certs-track" id="certs-track">
+
+            <!-- Card Set 1 -->
+            <!-- Card 1: SOLIDWORKS CSWA -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/cswa_certificate.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/cswa_certificate.png" alt="SOLIDWORKS Design Associate Certificate for Sarvesh Daphale"
+                    class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">Dassault Systèmes</span>
+                <h3 class="cert-title">Certified SOLIDWORKS Design Associate</h3>
+                <span class="cert-meta">CSWA · ID: C-FTKBU9SH52 · July 2026</span>
+              </div>
+            </div>
+
+            <!-- Card 2: DD-Robocon 2025 Participation -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/robocon_2025_cert.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/robocon_2025_cert.png" alt="DD-Robocon 2025 Certificate of Participation"
+                    class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">IIT Delhi & Prasar Bharati</span>
+                <h3 class="cert-title">DD-Robocon 2025 Certificate of Participation</h3>
+                <span class="cert-meta">ABU Robocon National Championship · July 2025</span>
+              </div>
+            </div>
+
+            <!-- Card 3: Electronics to Enclosure Workshop Coordinator -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/electronics_to_enclosure_cert.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/electronics_to_enclosure_cert.png" alt="Electronics to Enclosure Workshop Certificate"
+                    class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">Department of E&TC, PES's MCOE</span>
+                <h3 class="cert-title">Workshop Coordinator: Electronics to Enclosure</h3>
+                <span class="cert-meta">Two-Day Workshop Organizer · Feb 2026</span>
+              </div>
+            </div>
+
+            <!-- Card 4: Claude 101 Completion -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/claude_101_cert.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/claude_101_cert.png" alt="Claude 101 Certificate of Completion" class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">Anthropic</span>
+                <h3 class="cert-title">Claude 101 Certificate of Completion</h3>
+                <span class="cert-meta">Developer AI Enablement Course · July 2026</span>
+              </div>
+            </div>
+
+            <!-- Card Set 2 (Duplicate for Seamless Infinite Loop) -->
+            <!-- Card 1 Duplicate -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/cswa_certificate.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/cswa_certificate.png" alt="SOLIDWORKS Design Associate Certificate for Sarvesh Daphale"
+                    class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">Dassault Systèmes</span>
+                <h3 class="cert-title">Certified SOLIDWORKS Design Associate</h3>
+                <span class="cert-meta">CSWA · ID: C-FTKBU9SH52 · July 2026</span>
+              </div>
+            </div>
+
+            <!-- Card 2 Duplicate -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/robocon_2025_cert.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/robocon_2025_cert.png" alt="DD-Robocon 2025 Certificate of Participation"
+                    class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">IIT Delhi & Prasar Bharati</span>
+                <h3 class="cert-title">DD-Robocon 2025 Certificate of Participation</h3>
+                <span class="cert-meta">ABU Robocon National Championship · July 2025</span>
+              </div>
+            </div>
+
+            <!-- Card 3 Duplicate -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/electronics_to_enclosure_cert.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/electronics_to_enclosure_cert.png" alt="Electronics to Enclosure Workshop Certificate"
+                    class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">Department of E&TC, PES's MCOE</span>
+                <h3 class="cert-title">Workshop Coordinator: Electronics to Enclosure</h3>
+                <span class="cert-meta">Two-Day Workshop Organizer · Feb 2026</span>
+              </div>
+            </div>
+
+            <!-- Card 4 Duplicate -->
+            <div class="cert-card-outer js-lightbox-trigger" data-cert-src="assets/claude_101_cert.png">
+              <div class="cert-card-inner">
+                <div class="cert-link-wrapper">
+                  <img src="assets/claude_101_cert.png" alt="Claude 101 Certificate of Completion" class="cert-full-img">
+                  <div class="cert-img-overlay">
+                    <div class="cert-overlay-icon"><i class="ph ph-magnifying-glass-plus"></i></div>
+                    <span>EXPAND VIEW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-footer-text">
+                <span class="cert-authority">Anthropic</span>
+                <h3 class="cert-title">Claude 101 Certificate of Completion</h3>
+                <span class="cert-meta">Developer AI Enablement Course · July 2026</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Leadership Block -->
+        <div class="leadership-section-wrapper">
+          <div class="leadership-block">
+            <span class="section-label">ORGANISATION & LEADERSHIP</span>
+            <h3 class="leadership-title text-light">Team Vulcans — ABU Robocon</h3>
+            <p class="leadership-text">
+              As Mechanical Lead, I managed mechanical design, machining, fabrication coordination, and full assembly
+              integration. Leading a 20-member multidisciplinary team, we developed robust competition-grade autonomous
+              machinery to compete under tight national-level deadlines.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT & FOOTER SECTION (Deep Teal Background) -->
+  <footer id="contact" class="footer-section">
+    <div class="footer-bg-glow"></div>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand-col">
+          <span class="footer-eyebrow">GET IN TOUCH</span>
+          <h2 class="footer-heading">SARVESH DAPHALE</h2>
+          <p class="footer-tagline">Electronics & Robotics Engineer · Mechanical CAD Designer</p>
+          <div class="footer-statement-block">
+            <p class="footer-grit-tagline">"Engineered for the arena. Built to survive the deadline."</p>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-col-title">CONTACT DETAILS</h3>
+
+          <div class="contact-details-list">
+
+            <a href="mailto:sarveshdaphale10@gmail.com" class="contact-item-link group">
+              <div class="contact-icon">
+                <i class="ph ph-envelope"></i>
+              </div>
+              <div class="contact-text-wrapper">
+                <span class="contact-label">EMAIL</span>
+                <span class="contact-value">sarveshdaphale10@gmail.com</span>
+              </div>
+              <div class="contact-link-arrow">
+                <i class="ph ph-arrow-up-right"></i>
+              </div>
+            </a>
+
+            <a href="tel:+919359942314" class="contact-item-link group">
+              <div class="contact-icon">
+                <i class="ph ph-phone"></i>
+              </div>
+              <div class="contact-text-wrapper">
+                <span class="contact-label">PHONE</span>
+                <span class="contact-value">+91 9359942314</span>
+              </div>
+              <div class="contact-link-arrow">
+                <i class="ph ph-arrow-up-right"></i>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/sarvesh-daphale" target="_blank" rel="noopener noreferrer"
+              class="contact-item-link group">
+              <div class="contact-icon">
+                <i class="ph ph-linkedin-logo"></i>
+              </div>
+              <div class="contact-text-wrapper">
+                <span class="contact-label">LINKEDIN</span>
+                <span class="contact-value">linkedin.com/in/sarvesh-daphale</span>
+              </div>
+              <div class="contact-link-arrow">
+                <i class="ph ph-arrow-up-right"></i>
+              </div>
+            </a>
+
+            <div class="contact-item-static">
+              <div class="contact-icon">
+                <i class="ph ph-map-pin"></i>
+              </div>
+              <div class="contact-text-wrapper">
+                <span class="contact-label">LOCATION</span>
+                <span class="contact-value">Pune, Maharashtra, India</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">&copy; 2026 Sarvesh Daphale. All Rights Reserved.</p>
+        <a href="#home" class="btn-scroll-top" aria-label="Scroll to top">
+          <i class="ph ph-arrow-up"></i>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Certificate Previews -->
+  <div id="cert-modal" class="cert-modal-overlay" aria-hidden="true" role="dialog">
+    <button class="cert-modal-close" id="cert-modal-close" aria-label="Close modal">
+      <i class="ph ph-x"></i>
+    </button>
+    <div class="cert-modal-content">
+      <img id="cert-modal-img" src="" alt="Enlarged Certificate View">
+    </div>
+  </div>
+
+  <!-- SVG marker definitions for arrows in blueprints -->
+  <svg style="position: absolute; width: 0; height: 0;" width="0" height="0">
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"
+        orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" style="fill: var(--color-accent-primary);" />
+      </marker>
+    </defs>
+  </svg>
+
+  <!-- Scripting -->
+  <script src="main.js"></script>
+</body>
+
+</html>
